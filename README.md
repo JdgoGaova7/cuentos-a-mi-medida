@@ -152,6 +152,8 @@ ollama pull qwen3:4b-instruct  # and keep `ollama serve` running
 
 ## Credits and licenses
 
+- Project idea: number 8 in Maryam Miradi's video
+  [*9 AI Agent Architectures You Must Build to Stand Out*](https://www.youtube.com/watch?v=NcnYOLoCmxU).
 - Sauer, Lorenz, Blattmann & Rombach, *Adversarial Diffusion Distillation*, ECCV 2024.
 - Fernández Huerta, *Medidas sencillas de lecturabilidad*, Consigna 214, 1959.
 - SDXL-Turbo and SD-Turbo: Stability AI, non-commercial community license. SDXL 1.0 and LCM-SDXL: OpenRAIL++. The
